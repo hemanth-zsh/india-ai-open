@@ -160,4 +160,7 @@ git remote add origin https://github.com/<your-username>/<your-repo-name>.git
 git push -u origin main
 ```
 
+live interactive dashboard :https://india-ai-open-4ccjdupnrz2qru63lzjd97.streamlit.app/
+report document with 
+
 Deploy the live dashboard on [share.streamlit.io](https://www.google.com/search?q=https%3A%2F%2Fshare.streamlit.io) by selecting your repo, branch `main`, and main file path `app.py`.
