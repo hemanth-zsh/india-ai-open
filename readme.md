@@ -43,15 +43,9 @@ zippto-night-owl/
 ├── requirements.txt                    # Dependencies for Streamlit dashboard
 ├── dashboard_data.json                 # Pre-aggregated 320-row cube (instant dashboard load)
 ├── analysis.ipynb                      # Full 46-cell Jupyter notebook (local-ready DATA_DIR)
-├── analysis.py                         # Standalone Python script version of the analysis
 ├── queries.sql                         # Cleaned CTEs + all 12 business questions (PostgreSQL/DuckDB)
-├── dashboard/
-│   └── index.html                      # Standalone offline HTML dashboard
 ├── report/
 │   └── zippto_night_owl_report.pdf     # 5-page executive PDF report & CFO memo
-└── assets/
-    ├── chart_unit_econ.png
-    └── chart_novelty.png
 ```
 
 ---
@@ -148,19 +142,7 @@ psql -d zippto -f queries.sql
 ```
 
 ---
-
-## Push to GitHub & Deploy Live
-
-```bash
-git init
-git add .
-git commit -m "Zippto Night Owl: notebook, SQL queries, PDF report, and theme-adaptive Streamlit dashboard"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<your-repo-name>.git
-git push -u origin main
-```
-
 live interactive dashboard :https://india-ai-open-4ccjdupnrz2qru63lzjd97.streamlit.app/
-report document with 
+report document with :
 
 Deploy the live dashboard on [share.streamlit.io](https://www.google.com/search?q=https%3A%2F%2Fshare.streamlit.io) by selecting your repo, branch `main`, and main file path `app.py`.
