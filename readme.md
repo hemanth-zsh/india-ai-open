@@ -45,7 +45,7 @@ zippto-night-owl/
 ├── analysis.ipynb                      # Full 46-cell Jupyter notebook (local-ready DATA_DIR)
 ├── queries.sql                         # Cleaned CTEs + all 12 business questions (PostgreSQL/DuckDB)
 ├── report/
-│   └── zippto_night_owl_report.pdf     # 5-page executive PDF report & CFO memo
+   └── zippto_night_owl_report.pdf      # 5-page executive PDF report & CFO memo
 ```
 
 ---
@@ -114,9 +114,6 @@ After extracting the dataset into `data/extracted/`:
 ```bash
 # Interactive notebook
 jupyter notebook analysis.ipynb
-
-# Or run the standalone script
-python analysis.py
 ```
 
 ### 4. Run SQL Queries Locally (`queries.sql`)
@@ -142,7 +139,8 @@ psql -d zippto -f queries.sql
 ```
 
 ---
-live interactive dashboard :https://india-ai-open-4ccjdupnrz2qru63lzjd97.streamlit.app/
-report document with :
+#Live interactive dashboard :https://india-ai-open-4ccjdupnrz2qru63lzjd97.streamlit.app/
+#Report document with : https://drive.google.com/file/d/1sWuHJK9pu-66d2cEYajD09knbtzZuSQt/view?usp=sharing
+#Github repo : https://github.com/hemanth-zsh/india-ai-open.git
 
-Deploy the live dashboard on [share.streamlit.io](https://www.google.com/search?q=https%3A%2F%2Fshare.streamlit.io) by selecting your repo, branch `main`, and main file path `app.py`.
+
